@@ -74,8 +74,8 @@ kernel or file system extension is involved.
 Download and install the CernVM-FS package:
 
 ```bash
-curl -O 'https://ecsft.cern.ch/dist/cvmfs/prerelease/cvmfs-2.15.0-pre1/cvmfs-2.15.0~pre1.pkg'
-sudo installer -pkg 'cvmfs-2.15.0~pre1.pkg' -target /
+curl -O 'https://ecsft.cern.ch/dist/cvmfs/prerelease/cvmfs-2.15.0-pre9/cvmfs-2.15.0~pre9.pkg'
+sudo installer -pkg 'cvmfs-2.15.0~pre9.pkg' -target /
 ```
 
 The post-install script runs `cvmfs_config setup`. Configure the client
